@@ -12,7 +12,6 @@ from masking import mask_gender_terms
 
 @dataclass(frozen=True)
 class BiosConfig:
-    # ✅ HF dataset id that you confirmed works
     dataset_name: str = "LabHC/bias_in_bios"
 
     # Label policy
@@ -302,7 +301,6 @@ def load_bios(
         "mask_token": cfg.mask_token if cfg.mask_gender else None,
         "lowercase_text": cfg.lowercase_text,
         "gender_normalization": {"M": "male", "F": "female", "UNK": "unknown/other"},
-        # ✅ This is the key debug info for teammates:
         **gender_mapping_meta,
     }
 

@@ -76,4 +76,3 @@ dataset statistics (dataset_stats.json)
 
 summary tables and plots for class and gender distributions
 
-These outputs serve as the shared foundation for all subsequent modeling, evaluation, and fairness analyses in the project.
